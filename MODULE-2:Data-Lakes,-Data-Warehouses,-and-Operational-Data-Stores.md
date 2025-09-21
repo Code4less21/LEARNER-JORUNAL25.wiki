@@ -38,3 +38,13 @@ RELATIONAL MODEDELLING :
 Relational modelling is a method used to structure data in a database by defining relationships among data points. 
 It involves organising data into tables (relations) that include rows (records) and columns (attributes). 
 Key concepts such as primary keys (unique identifiers for each record) and foreign keys (identifiers that establish relationships between tables) are crucial. Relational models facilitate efficient data retrieval and manipulation through structured queries. This methodical approach to organising data is similar to creating a detailed map of a city, where every element has a specific place and relation to others, enabling easy navigation and management
+
+
+***TODO LIST****
+Reflect on the data currently managed within your organisation. How many relational databases can you identify?
+
+Investigate a specific example where restructuring data according to relational modelling principles enhanced operational efficiency or decision-making.
+
+Write down your analysis in your learning journal, including the current challenges, proposed improvements, and the expected benefits.
+
+Identify a colleague or a stakeholder in your business who could provide insights into how these changes might be implemented.
