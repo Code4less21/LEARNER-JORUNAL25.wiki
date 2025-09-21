@@ -125,3 +125,34 @@ JSON files: support nested structures and are commonly used for representing sem
 
 Parquet files :offer advanced features such as schema evolution, predicate pushdown, and efficient encoding schemes. These features make Parquet ideal for data analytics and big data processing frameworks like Apache Spark and Apache Hive
 
+========================================================================================================
+Redis
+An open-source, in-memory data structure store that can be used as a database, cache, and message broker.
+
+
+Riak
+An open-source, distributed key-value database that is designed for high availability and scalability.
+
+
+Berkeley DB
+A family of embedded key-value databases that are designed for high performance and low-level storage, and are often used in embedded systems and mobile devices.
+
+
+Memcached
+An open-source, in-memory key-value cache that is often used to speed up dynamic web applications by reducing the number of times an external data source must be read.
+
+
+RocksDB
+An open-source, persistent key-value store that is based on LevelDB and is optimized for storage on flash and hard disk drives.
+
+
+Amazon DynamoDB
+A fully managed, highly available, key-value database service that is part of the Amazon Web Services (AWS) ecosystem.
+
+
+Azure Cosmos DB
+A globally distributed, multi-model database service that supports key-value, document, graph, and column-family data models.
+
+
+Google Cloud Bigtable
+A fully managed, high-performance, wide-column NoSQL key-value store that is part of the Google Cloud Platform (GCP) ecosystem.
