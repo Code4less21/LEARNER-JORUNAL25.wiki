@@ -15,3 +15,22 @@ Consider a specific business scenario or project within your organisation where 
 data warehouse, and ODS would be critical. 
 
 Discuss your thoughts in your learning journal, and identify a stakeholder who could offer additional perspective on this decision.
+
+
+
+===========================================================================================================================================
+MODULE 2:Intro to Data Structuring: Schema-on-Write, Relational Modelling
+
+SCHEME-0N-WRITE : 
+Schema-on-write is a foundational concept in data management, particularly relevant to relational databases. It requires that the schema, or structure of the data, be defined before any data is written to the database. 
+This pre-definition ensures data consistency and integrity, as each data entry must conform to the established schema, including data types, relationships, and constraints. This approach is akin to planning the architecture of a building before construction begins, ensuring that all components fit together as intended and meet specific standards.
+
+
+Schema on Write | Schema on Read:
+
+Fast reads      | Slower reads
+Slower loads    | Fast loads
+Not agile       | Very agile
+Structured      | Structured / Unstructured
+Fewer errors    | More errors
+
