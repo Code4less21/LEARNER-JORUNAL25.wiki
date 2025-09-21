@@ -34,3 +34,7 @@ Not agile       | Very agile
 Structured      | Structured / Unstructured
 Fewer errors    | More errors
 
+RELATIONAL MODEDELLING : 
+Relational modelling is a method used to structure data in a database by defining relationships among data points. 
+It involves organising data into tables (relations) that include rows (records) and columns (attributes). 
+Key concepts such as primary keys (unique identifiers for each record) and foreign keys (identifiers that establish relationships between tables) are crucial. Relational models facilitate efficient data retrieval and manipulation through structured queries. This methodical approach to organising data is similar to creating a detailed map of a city, where every element has a specific place and relation to others, enabling easy navigation and management
