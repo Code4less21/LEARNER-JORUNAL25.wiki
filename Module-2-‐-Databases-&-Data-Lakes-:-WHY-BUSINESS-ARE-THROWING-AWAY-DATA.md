@@ -96,8 +96,32 @@ Total Estimated Yearly Cost:
 Reflection: In your learning journal
 
 1.Reflect on how different storage solutions—HDFS, key-value stores, and Parquet—can meet the diverse data storage and analysis needs within your organisation.
+answer: This innovative approach allowed for cheap commodity storage, offering resilience by storing three copies of each file and distribution by ensuring each file resides on at least three different machines. This configuration not only provided a cost-effective solution for managing vast amounts of data but also enhanced data accessibility and analysis capabilities.
+
+answer:Key-value stores offer a straightforward yet efficient method for storing and retrieving data based on a unique key, tailoring their approach for scenarios where quick data access is critical. Meanwhile, the Parquet format, designed for efficiency in analytic queries, employs a columnar storage strategy that significantly reduces disk I/O, facilitating faster data processing and enabling schema evolution with minimal overhead.
 
 
 2.Consider the impact of these technologies on data accessibility, analytics capabilities, and overall strategic objectives.
+Answer:This section discusses the trade-offs between using Hard Disk Drives (HDDs) and Solid-State Drives (SSDs) for data storage, touching on aspects of speed, durability, and cost. HDDs, with their mechanical parts, are generally more affordable but slower and more prone to failure compared to SSDs, which offer faster data access but at a higher price point. The Parquet format, by addressing the need for efficient data analytics through its columnar storage approach, enables organisations to conduct analytic queries more efficiently, leveraging schema evolution to adapt to changing data requirements without significant reengineering.
 
 3.Identify a specific data challenge in your organisation and propose a storage solution that addresses this challenge, outlining the benefits and any potential limitations.
+Answer: 
+STRUCTURE : 
+CSV files are plain text files where each line represents a single row of data, and values are separated by commas or other delimiters.
+
+JSON files store data in a hierarchical format using key-value pairs, making them suitable for representing nested or complex data structures.
+
+Parquet files are columnar storage formats, meaning data is stored by column rather than by row. This structure allows for better compression and efficient storage, especially for large datasets with many columns
+
+EFFICENCY : 
+CSV files are simple and easy to read/write but may not be efficient for large datasets or analytical workloads due to their row-oriented structure.
+JSON files offer flexibility and support for complex data structures but can be less efficient in terms of storage and processing compared to more optimised formats.
+Parquet files are highly optimised for analytical queries, as they allow for selective column reads and efficient compression techniques. This results in faster data processing and reduced I/O overhead compared to CSV and JSON files.
+
+FUNCTIONALITY : 
+CSV files: are widely supported and easy to work with in many programming languages and tools. However, they lack built-in support for nested data structures or data types.
+
+JSON files: support nested structures and are commonly used for representing semi-structured data. They are well-suited for web APIs and applications where flexibility is important.
+
+Parquet files :offer advanced features such as schema evolution, predicate pushdown, and efficient encoding schemes. These features make Parquet ideal for data analytics and big data processing frameworks like Apache Spark and Apache Hive
+
