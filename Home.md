@@ -1,1 +1,1 @@
-Welcome to the LEARNER-JORUNAL25 wiki!
+LEARNER-JORUNAL25 wiki! Module 2 - Databases & Data Lakes
