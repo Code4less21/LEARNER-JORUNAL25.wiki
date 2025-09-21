@@ -92,3 +92,12 @@ Additional Costs (Processing, Egress, etc.): $186,000 * 0.25 = $46,500
 Total Estimated Yearly Cost:
 
 ~$232,500
+==========================================================================================================================================
+Reflection: In your learning journal
+
+1.Reflect on how different storage solutions—HDFS, key-value stores, and Parquet—can meet the diverse data storage and analysis needs within your organisation.
+
+
+2.Consider the impact of these technologies on data accessibility, analytics capabilities, and overall strategic objectives.
+
+3.Identify a specific data challenge in your organisation and propose a storage solution that addresses this challenge, outlining the benefits and any potential limitations.
